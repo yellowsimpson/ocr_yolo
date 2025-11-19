@@ -15,8 +15,8 @@ class YoloOcrNode(Node):
         super().__init__("yolo_ocr_node")
 
         # ===== ROS2 파라미터 =====
-        self.declare_parameter("model_path", "/home/deepet/VSCode/xyz_2st_project/sample/weight/Vehicle_number.pt")
-        self.declare_parameter("camera_device", "/dev/video4")       # 또는 0
+        self.declare_parameter("model_path", "/home/deepet/VSCode/ocr_yolo/ros2_ws/vehicle_number.pt")
+        self.declare_parameter("camera_device", "/dev/video5")       # 또는 0
         self.declare_parameter("capture_interval_sec", 5.0)
         self.declare_parameter("lock_duration_sec", 5.0)
         self.declare_parameter("plate_class_id", -1)                  # -1이면 필터 안 함
